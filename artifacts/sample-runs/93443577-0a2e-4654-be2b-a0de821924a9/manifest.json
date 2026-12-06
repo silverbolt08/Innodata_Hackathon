@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "id": "93443577-0a2e-4654-be2b-a0de821924a9",
+  "started": "2026-12-06T13:14:40.483Z",
+  "model": "gemini-3.8-flash",
+  "planned": 1,
+  "finished": true,
+  "records": [
+    {
+      "task": {
+        "id": "v1-s1-both-base",
+        "seed": 1,
+        "groupId": "v1-s1",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 104,
+            "q2": 102
+          },
+          {
+            "region": "East",
+            "q1": 98,
+            "q2": 108
+          },
+          {
+            "region": "South",
+            "q1": 112,
+            "q2": 100
+          },
+          {
+            "region": "West",
+            "q1": 101,
+            "q2": 95
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "base",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 104
+            },
+            {
+              "label": "East",
+              "value": 98
+            },
+            {
+              "label": "South",
+              "value": 112
+            },
+            {
+              "label": "West",
+              "value": 101
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 102
+            },
+            {
+              "label": "East",
+              "value": 108
+            },
+            {
+              "label": "South",
+              "value": 100
+            },
+            {
+              "label": "West",
+              "value": 95
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "f1f0e5898e303c9580d1d2bd6fb7b6bc1062c70b516ab7ec3d236475789c9f46",
+      "file": "f1f0e5898e303c9580d1d2bd6fb7b6bc1062c70b516ab7ec3d236475789c9f46.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "North, South",
+      "evidence": [
+        "North · Q1 104 ≥ 100 · Q2 102 ≥ 100 · qualifies",
+        "East · Q1 98 < 100 · Q2 108 ≥ 100 · does not qualify",
+        "South · Q1 112 ≥ 100 · Q2 100 ≥ 100 · qualifies",
+        "West · Q1 101 ≥ 100 · Q2 95 < 100 · does not qualify"
+      ],
+      "raw": "North, South",
+      "modelVersion": "gemini-3.8-flash",
+      "status": "correct",
+      "parsed": "North, South"
+    }
+  ],
+  "report": {
+    "groups": 1,
+    "overall": {
+      "attempted": 1,
+      "completed": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "malformed": 0,
+      "providerErrors": 0
+    },
+    "families": {
+      "both": {
+        "attempted": 1,
+        "completed": 1,
+        "correct": 1,
+        "incorrect": 0,
+        "malformed": 0,
+        "providerErrors": 0
+      }
+    },
+    "pairs": {
+      "layout": {
+        "attempted": 0,
+        "completed": 0,
+        "bothCorrect": 0,
+        "comparable": 0,
+        "repeated": 0,
+        "changed": 0,
+        "repeatedWrong": 0,
+        "changedWrong": 0
+      },
+      "data": {
+        "attempted": 0,
+        "completed": 0,
+        "bothCorrect": 0,
+        "comparable": 0,
+        "repeated": 0,
+        "changed": 0,
+        "repeatedWrong": 0,
+        "changedWrong": 0
+      }
+    }
+  }
+}

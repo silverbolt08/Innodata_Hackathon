@@ -1,0 +1,5780 @@
+{
+  "schemaVersion": 1,
+  "id": "6ee252f9-9c7a-437a-827a-fe826e236e2d",
+  "started": "2026-12-06T13:23:54.287Z",
+  "model": "gemini-3.8-flash",
+  "retryOf": "666c50c4-a4fa-460f-9268-04ce5c714dcb",
+  "planned": 50,
+  "finished": true,
+  "records": [
+    {
+      "task": {
+        "id": "v1-s3-comparison-base",
+        "seed": 3,
+        "groupId": "v1-s3",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 107,
+            "q2": 92
+          },
+          {
+            "region": "East",
+            "q1": 98,
+            "q2": 112
+          },
+          {
+            "region": "South",
+            "q1": 102,
+            "q2": 91
+          },
+          {
+            "region": "West",
+            "q1": 111,
+            "q2": 100
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "comparison",
+        "variant": "base",
+        "quarter": "q2",
+        "regions": [
+          "East",
+          "West"
+        ],
+        "question": "Which region earned more revenue in Q2, East or West?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 107
+            },
+            {
+              "label": "East",
+              "value": 98
+            },
+            {
+              "label": "South",
+              "value": 102
+            },
+            {
+              "label": "West",
+              "value": 111
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 92
+            },
+            {
+              "label": "East",
+              "value": 112
+            },
+            {
+              "label": "South",
+              "value": 91
+            },
+            {
+              "label": "West",
+              "value": 100
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "2ee227f505a5f5c53adebad37378ffa256a7c1f60cff47efd5adac92bfe49ffe",
+      "file": "2ee227f505a5f5c53adebad37378ffa256a7c1f60cff47efd5adac92bfe49ffe.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which region earned more revenue in Q2, East or West?\nReturn only the region name.",
+      "answer": "East",
+      "evidence": [
+        "Q2 · East $112k > West $100k"
+      ],
+      "raw": "East",
+      "modelVersion": "gemini-3.8-flash",
+      "status": "correct",
+      "parsed": "East"
+    },
+    {
+      "task": {
+        "id": "v1-s8-comparison-base",
+        "seed": 8,
+        "groupId": "v1-s8",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 113,
+            "q2": 96
+          },
+          {
+            "region": "East",
+            "q1": 108,
+            "q2": 92
+          },
+          {
+            "region": "South",
+            "q1": 91,
+            "q2": 107
+          },
+          {
+            "region": "West",
+            "q1": 89,
+            "q2": 110
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "comparison",
+        "variant": "base",
+        "quarter": "q2",
+        "regions": [
+          "North",
+          "East"
+        ],
+        "question": "Which region earned more revenue in Q2, North or East?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 113
+            },
+            {
+              "label": "East",
+              "value": 108
+            },
+            {
+              "label": "South",
+              "value": 91
+            },
+            {
+              "label": "West",
+              "value": 89
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 96
+            },
+            {
+              "label": "East",
+              "value": 92
+            },
+            {
+              "label": "South",
+              "value": 107
+            },
+            {
+              "label": "West",
+              "value": 110
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "0e8d2ba469ddb7f68a6c5de2c9045dc03540680d023101116f4b2cddd753885b",
+      "file": "0e8d2ba469ddb7f68a6c5de2c9045dc03540680d023101116f4b2cddd753885b.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which region earned more revenue in Q2, North or East?\nReturn only the region name.",
+      "answer": "North",
+      "evidence": [
+        "Q2 · North $96k > East $92k"
+      ],
+      "raw": "North",
+      "modelVersion": "gemini-3.8-flash",
+      "status": "correct",
+      "parsed": "North"
+    },
+    {
+      "task": {
+        "id": "v1-s1-both-data",
+        "seed": 1,
+        "groupId": "v1-s1",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 104,
+            "q2": 99
+          },
+          {
+            "region": "East",
+            "q1": 98,
+            "q2": 108
+          },
+          {
+            "region": "South",
+            "q1": 112,
+            "q2": 100
+          },
+          {
+            "region": "West",
+            "q1": 101,
+            "q2": 95
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "data",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 104
+            },
+            {
+              "label": "East",
+              "value": 98
+            },
+            {
+              "label": "South",
+              "value": 112
+            },
+            {
+              "label": "West",
+              "value": 101
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 99
+            },
+            {
+              "label": "East",
+              "value": 108
+            },
+            {
+              "label": "South",
+              "value": 100
+            },
+            {
+              "label": "West",
+              "value": 95
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "4087d29fba678cfd5d5da4b8892c944cee06efb4a8eb3d19361ecd2a4ea254d8",
+      "file": "4087d29fba678cfd5d5da4b8892c944cee06efb4a8eb3d19361ecd2a4ea254d8.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "South",
+      "evidence": [
+        "North · Q1 104 ≥ 100 · Q2 99 < 100 · does not qualify",
+        "East · Q1 98 < 100 · Q2 108 ≥ 100 · does not qualify",
+        "South · Q1 112 ≥ 100 · Q2 100 ≥ 100 · qualifies",
+        "West · Q1 101 ≥ 100 · Q2 95 < 100 · does not qualify"
+      ],
+      "raw": "South",
+      "modelVersion": "gemini-3.8-flash",
+      "status": "correct",
+      "parsed": "South"
+    },
+    {
+      "task": {
+        "id": "v1-s3-both-data",
+        "seed": 3,
+        "groupId": "v1-s3",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 107,
+            "q2": 92
+          },
+          {
+            "region": "East",
+            "q1": 98,
+            "q2": 112
+          },
+          {
+            "region": "South",
+            "q1": 102,
+            "q2": 91
+          },
+          {
+            "region": "West",
+            "q1": 99,
+            "q2": 100
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "data",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 107
+            },
+            {
+              "label": "East",
+              "value": 98
+            },
+            {
+              "label": "South",
+              "value": 102
+            },
+            {
+              "label": "West",
+              "value": 99
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 92
+            },
+            {
+              "label": "East",
+              "value": 112
+            },
+            {
+              "label": "South",
+              "value": 91
+            },
+            {
+              "label": "West",
+              "value": 100
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "c783fd2ca420218f69ac31e5344f88adda97a76e36770390c5fd0de2d9004527",
+      "file": "c783fd2ca420218f69ac31e5344f88adda97a76e36770390c5fd0de2d9004527.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "none",
+      "evidence": [
+        "North · Q1 107 ≥ 100 · Q2 92 < 100 · does not qualify",
+        "East · Q1 98 < 100 · Q2 112 ≥ 100 · does not qualify",
+        "South · Q1 102 ≥ 100 · Q2 91 < 100 · does not qualify",
+        "West · Q1 99 < 100 · Q2 100 ≥ 100 · does not qualify"
+      ],
+      "raw": "none",
+      "modelVersion": "gemini-3.8-flash",
+      "status": "correct",
+      "parsed": "none"
+    },
+    {
+      "task": {
+        "id": "v1-s10-both-layout",
+        "seed": 10,
+        "groupId": "v1-s10",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 103,
+            "q2": 98
+          },
+          {
+            "region": "East",
+            "q1": 100,
+            "q2": 114
+          },
+          {
+            "region": "South",
+            "q1": 93,
+            "q2": 107
+          },
+          {
+            "region": "West",
+            "q1": 108,
+            "q2": 87
+          }
+        ],
+        "quarters": [
+          "q2",
+          "q1"
+        ],
+        "family": "both",
+        "variant": "layout",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 98
+            },
+            {
+              "label": "East",
+              "value": 114
+            },
+            {
+              "label": "South",
+              "value": 107
+            },
+            {
+              "label": "West",
+              "value": 87
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 103
+            },
+            {
+              "label": "East",
+              "value": 100
+            },
+            {
+              "label": "South",
+              "value": 93
+            },
+            {
+              "label": "West",
+              "value": 108
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "654b9208f30d788771618b9c583725b9ac215e3599345bcb88ae2a02dd4b8543",
+      "file": "654b9208f30d788771618b9c583725b9ac215e3599345bcb88ae2a02dd4b8543.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "East",
+      "evidence": [
+        "North · Q1 103 ≥ 100 · Q2 98 < 100 · does not qualify",
+        "East · Q1 100 ≥ 100 · Q2 114 ≥ 100 · qualifies",
+        "South · Q1 93 < 100 · Q2 107 ≥ 100 · does not qualify",
+        "West · Q1 108 ≥ 100 · Q2 87 < 100 · does not qualify"
+      ],
+      "raw": "East",
+      "modelVersion": "gemini-3.8-flash",
+      "status": "correct",
+      "parsed": "East"
+    },
+    {
+      "task": {
+        "id": "v1-s1-both-layout",
+        "seed": 1,
+        "groupId": "v1-s1",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 104,
+            "q2": 102
+          },
+          {
+            "region": "East",
+            "q1": 98,
+            "q2": 108
+          },
+          {
+            "region": "South",
+            "q1": 112,
+            "q2": 100
+          },
+          {
+            "region": "West",
+            "q1": 101,
+            "q2": 95
+          }
+        ],
+        "quarters": [
+          "q2",
+          "q1"
+        ],
+        "family": "both",
+        "variant": "layout",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 102
+            },
+            {
+              "label": "East",
+              "value": 108
+            },
+            {
+              "label": "South",
+              "value": 100
+            },
+            {
+              "label": "West",
+              "value": 95
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 104
+            },
+            {
+              "label": "East",
+              "value": 98
+            },
+            {
+              "label": "South",
+              "value": 112
+            },
+            {
+              "label": "West",
+              "value": 101
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "6dc43fd6f1708a47a8c79d5d81aa4568a8766e64d1c846c37a69b974834c3363",
+      "file": "6dc43fd6f1708a47a8c79d5d81aa4568a8766e64d1c846c37a69b974834c3363.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "North, South",
+      "evidence": [
+        "North · Q1 104 ≥ 100 · Q2 102 ≥ 100 · qualifies",
+        "East · Q1 98 < 100 · Q2 108 ≥ 100 · does not qualify",
+        "South · Q1 112 ≥ 100 · Q2 100 ≥ 100 · qualifies",
+        "West · Q1 101 ≥ 100 · Q2 95 < 100 · does not qualify"
+      ],
+      "raw": "North, South",
+      "modelVersion": "gemini-3.8-flash",
+      "status": "correct",
+      "parsed": "North, South"
+    },
+    {
+      "task": {
+        "id": "v1-s1-comparison-base",
+        "seed": 1,
+        "groupId": "v1-s1",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 104,
+            "q2": 102
+          },
+          {
+            "region": "East",
+            "q1": 98,
+            "q2": 108
+          },
+          {
+            "region": "South",
+            "q1": 112,
+            "q2": 100
+          },
+          {
+            "region": "West",
+            "q1": 101,
+            "q2": 95
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "comparison",
+        "variant": "base",
+        "quarter": "q2",
+        "regions": [
+          "West",
+          "South"
+        ],
+        "question": "Which region earned more revenue in Q2, West or South?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 104
+            },
+            {
+              "label": "East",
+              "value": 98
+            },
+            {
+              "label": "South",
+              "value": 112
+            },
+            {
+              "label": "West",
+              "value": 101
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 102
+            },
+            {
+              "label": "East",
+              "value": 108
+            },
+            {
+              "label": "South",
+              "value": 100
+            },
+            {
+              "label": "West",
+              "value": 95
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "f1f0e5898e303c9580d1d2bd6fb7b6bc1062c70b516ab7ec3d236475789c9f46",
+      "file": "f1f0e5898e303c9580d1d2bd6fb7b6bc1062c70b516ab7ec3d236475789c9f46.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which region earned more revenue in Q2, West or South?\nReturn only the region name.",
+      "answer": "South",
+      "evidence": [
+        "Q2 · South $100k > West $95k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s4-both-data",
+        "seed": 4,
+        "groupId": "v1-s4",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 100,
+            "q2": 105
+          },
+          {
+            "region": "East",
+            "q1": 109,
+            "q2": 112
+          },
+          {
+            "region": "South",
+            "q1": 101,
+            "q2": 85
+          },
+          {
+            "region": "West",
+            "q1": 96,
+            "q2": 108
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "data",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 100
+            },
+            {
+              "label": "East",
+              "value": 109
+            },
+            {
+              "label": "South",
+              "value": 101
+            },
+            {
+              "label": "West",
+              "value": 96
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 105
+            },
+            {
+              "label": "East",
+              "value": 112
+            },
+            {
+              "label": "South",
+              "value": 85
+            },
+            {
+              "label": "West",
+              "value": 108
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "be98607adda022c4d547e942d0680c8e24d504905c12438822be6429590b961e",
+      "file": "be98607adda022c4d547e942d0680c8e24d504905c12438822be6429590b961e.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "North, East",
+      "evidence": [
+        "North · Q1 100 ≥ 100 · Q2 105 ≥ 100 · qualifies",
+        "East · Q1 109 ≥ 100 · Q2 112 ≥ 100 · qualifies",
+        "South · Q1 101 ≥ 100 · Q2 85 < 100 · does not qualify",
+        "West · Q1 96 < 100 · Q2 108 ≥ 100 · does not qualify"
+      ],
+      "status": "provider_error",
+      "error": "The operation was aborted due to timeout",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s7-both-layout",
+        "seed": 7,
+        "groupId": "v1-s7",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 106,
+            "q2": 93
+          },
+          {
+            "region": "East",
+            "q1": 103,
+            "q2": 111
+          },
+          {
+            "region": "South",
+            "q1": 100,
+            "q2": 100
+          },
+          {
+            "region": "West",
+            "q1": 89,
+            "q2": 108
+          }
+        ],
+        "quarters": [
+          "q2",
+          "q1"
+        ],
+        "family": "both",
+        "variant": "layout",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 93
+            },
+            {
+              "label": "East",
+              "value": 111
+            },
+            {
+              "label": "South",
+              "value": 100
+            },
+            {
+              "label": "West",
+              "value": 108
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 106
+            },
+            {
+              "label": "East",
+              "value": 103
+            },
+            {
+              "label": "South",
+              "value": 100
+            },
+            {
+              "label": "West",
+              "value": 89
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "b90bdd5b7fd9839fd6f2ec1daea496ea375fb7ce734cf44a5472f79482c55d9f",
+      "file": "b90bdd5b7fd9839fd6f2ec1daea496ea375fb7ce734cf44a5472f79482c55d9f.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "East, South",
+      "evidence": [
+        "North · Q1 106 ≥ 100 · Q2 93 < 100 · does not qualify",
+        "East · Q1 103 ≥ 100 · Q2 111 ≥ 100 · qualifies",
+        "South · Q1 100 ≥ 100 · Q2 100 ≥ 100 · qualifies",
+        "West · Q1 89 < 100 · Q2 108 ≥ 100 · does not qualify"
+      ],
+      "raw": "East, South",
+      "modelVersion": "gemini-3.8-flash",
+      "status": "correct",
+      "parsed": "East, South"
+    },
+    {
+      "task": {
+        "id": "v1-s5-both-base",
+        "seed": 5,
+        "groupId": "v1-s5",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 111,
+            "q2": 112
+          },
+          {
+            "region": "East",
+            "q1": 90,
+            "q2": 101
+          },
+          {
+            "region": "South",
+            "q1": 109,
+            "q2": 89
+          },
+          {
+            "region": "West",
+            "q1": 107,
+            "q2": 103
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "base",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 111
+            },
+            {
+              "label": "East",
+              "value": 90
+            },
+            {
+              "label": "South",
+              "value": 109
+            },
+            {
+              "label": "West",
+              "value": 107
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 112
+            },
+            {
+              "label": "East",
+              "value": 101
+            },
+            {
+              "label": "South",
+              "value": 89
+            },
+            {
+              "label": "West",
+              "value": 103
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "7ff71da685ef27ec93117efba88d3a37319ddedbfbfbe8812704f5656425bb01",
+      "file": "7ff71da685ef27ec93117efba88d3a37319ddedbfbfbe8812704f5656425bb01.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "North, West",
+      "evidence": [
+        "North · Q1 111 ≥ 100 · Q2 112 ≥ 100 · qualifies",
+        "East · Q1 90 < 100 · Q2 101 ≥ 100 · does not qualify",
+        "South · Q1 109 ≥ 100 · Q2 89 < 100 · does not qualify",
+        "West · Q1 107 ≥ 100 · Q2 103 ≥ 100 · qualifies"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s4-comparison-base",
+        "seed": 4,
+        "groupId": "v1-s4",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 98,
+            "q2": 105
+          },
+          {
+            "region": "East",
+            "q1": 109,
+            "q2": 112
+          },
+          {
+            "region": "South",
+            "q1": 101,
+            "q2": 85
+          },
+          {
+            "region": "West",
+            "q1": 96,
+            "q2": 108
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "comparison",
+        "variant": "base",
+        "quarter": "q1",
+        "regions": [
+          "East",
+          "West"
+        ],
+        "question": "Which region earned more revenue in Q1, East or West?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 98
+            },
+            {
+              "label": "East",
+              "value": 109
+            },
+            {
+              "label": "South",
+              "value": 101
+            },
+            {
+              "label": "West",
+              "value": 96
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 105
+            },
+            {
+              "label": "East",
+              "value": 112
+            },
+            {
+              "label": "South",
+              "value": 85
+            },
+            {
+              "label": "West",
+              "value": 108
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "d7afa8b5fbc82926fa2dd4a134d8b1d602061df87681996b3e2ddd73346a127d",
+      "file": "d7afa8b5fbc82926fa2dd4a134d8b1d602061df87681996b3e2ddd73346a127d.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which region earned more revenue in Q1, East or West?\nReturn only the region name.",
+      "answer": "East",
+      "evidence": [
+        "Q1 · East $109k > West $96k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s6-both-data",
+        "seed": 6,
+        "groupId": "v1-s6",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 115,
+            "q2": 85
+          },
+          {
+            "region": "East",
+            "q1": 100,
+            "q2": 86
+          },
+          {
+            "region": "South",
+            "q1": 108,
+            "q2": 100
+          },
+          {
+            "region": "West",
+            "q1": 91,
+            "q2": 101
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "data",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 115
+            },
+            {
+              "label": "East",
+              "value": 100
+            },
+            {
+              "label": "South",
+              "value": 108
+            },
+            {
+              "label": "West",
+              "value": 91
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 85
+            },
+            {
+              "label": "East",
+              "value": 86
+            },
+            {
+              "label": "South",
+              "value": 100
+            },
+            {
+              "label": "West",
+              "value": 101
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "372e8391225e6cd07ecaa5aae0f9081fd4dc0a7c5eef325c223dbe1b8bc7af60",
+      "file": "372e8391225e6cd07ecaa5aae0f9081fd4dc0a7c5eef325c223dbe1b8bc7af60.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "South",
+      "evidence": [
+        "North · Q1 115 ≥ 100 · Q2 85 < 100 · does not qualify",
+        "East · Q1 100 ≥ 100 · Q2 86 < 100 · does not qualify",
+        "South · Q1 108 ≥ 100 · Q2 100 ≥ 100 · qualifies",
+        "West · Q1 91 < 100 · Q2 101 ≥ 100 · does not qualify"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s6-comparison-base",
+        "seed": 6,
+        "groupId": "v1-s6",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 115,
+            "q2": 85
+          },
+          {
+            "region": "East",
+            "q1": 100,
+            "q2": 86
+          },
+          {
+            "region": "South",
+            "q1": 108,
+            "q2": 96
+          },
+          {
+            "region": "West",
+            "q1": 91,
+            "q2": 101
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "comparison",
+        "variant": "base",
+        "quarter": "q2",
+        "regions": [
+          "East",
+          "South"
+        ],
+        "question": "Which region earned more revenue in Q2, East or South?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 115
+            },
+            {
+              "label": "East",
+              "value": 100
+            },
+            {
+              "label": "South",
+              "value": 108
+            },
+            {
+              "label": "West",
+              "value": 91
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 85
+            },
+            {
+              "label": "East",
+              "value": 86
+            },
+            {
+              "label": "South",
+              "value": 96
+            },
+            {
+              "label": "West",
+              "value": 101
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "cf052d47aff9d2e10c100e8122c57b80e14959ff46a9da29365f3f385fddaf13",
+      "file": "cf052d47aff9d2e10c100e8122c57b80e14959ff46a9da29365f3f385fddaf13.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which region earned more revenue in Q2, East or South?\nReturn only the region name.",
+      "answer": "South",
+      "evidence": [
+        "Q2 · South $96k > East $86k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s8-both-data",
+        "seed": 8,
+        "groupId": "v1-s8",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 113,
+            "q2": 96
+          },
+          {
+            "region": "East",
+            "q1": 108,
+            "q2": 92
+          },
+          {
+            "region": "South",
+            "q1": 91,
+            "q2": 107
+          },
+          {
+            "region": "West",
+            "q1": 100,
+            "q2": 110
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "data",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 113
+            },
+            {
+              "label": "East",
+              "value": 108
+            },
+            {
+              "label": "South",
+              "value": 91
+            },
+            {
+              "label": "West",
+              "value": 100
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 96
+            },
+            {
+              "label": "East",
+              "value": 92
+            },
+            {
+              "label": "South",
+              "value": 107
+            },
+            {
+              "label": "West",
+              "value": 110
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "ab001ab180b99ea92f183749bfb47e8fd1b5ea685a8c88fb81575a13976e84b4",
+      "file": "ab001ab180b99ea92f183749bfb47e8fd1b5ea685a8c88fb81575a13976e84b4.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "West",
+      "evidence": [
+        "North · Q1 113 ≥ 100 · Q2 96 < 100 · does not qualify",
+        "East · Q1 108 ≥ 100 · Q2 92 < 100 · does not qualify",
+        "South · Q1 91 < 100 · Q2 107 ≥ 100 · does not qualify",
+        "West · Q1 100 ≥ 100 · Q2 110 ≥ 100 · qualifies"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s7-comparison-base",
+        "seed": 7,
+        "groupId": "v1-s7",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 106,
+            "q2": 93
+          },
+          {
+            "region": "East",
+            "q1": 103,
+            "q2": 111
+          },
+          {
+            "region": "South",
+            "q1": 100,
+            "q2": 100
+          },
+          {
+            "region": "West",
+            "q1": 89,
+            "q2": 108
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "comparison",
+        "variant": "base",
+        "quarter": "q1",
+        "regions": [
+          "East",
+          "South"
+        ],
+        "question": "Which region earned more revenue in Q1, East or South?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 106
+            },
+            {
+              "label": "East",
+              "value": 103
+            },
+            {
+              "label": "South",
+              "value": 100
+            },
+            {
+              "label": "West",
+              "value": 89
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 93
+            },
+            {
+              "label": "East",
+              "value": 111
+            },
+            {
+              "label": "South",
+              "value": 100
+            },
+            {
+              "label": "West",
+              "value": 108
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "e05280d633db6d540f50881ba552285e70a8509eb22134f4c32c1360527a5f6d",
+      "file": "e05280d633db6d540f50881ba552285e70a8509eb22134f4c32c1360527a5f6d.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which region earned more revenue in Q1, East or South?\nReturn only the region name.",
+      "answer": "East",
+      "evidence": [
+        "Q1 · East $103k > South $100k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s6-both-base",
+        "seed": 6,
+        "groupId": "v1-s6",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 115,
+            "q2": 85
+          },
+          {
+            "region": "East",
+            "q1": 100,
+            "q2": 86
+          },
+          {
+            "region": "South",
+            "q1": 108,
+            "q2": 96
+          },
+          {
+            "region": "West",
+            "q1": 91,
+            "q2": 101
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "base",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 115
+            },
+            {
+              "label": "East",
+              "value": 100
+            },
+            {
+              "label": "South",
+              "value": 108
+            },
+            {
+              "label": "West",
+              "value": 91
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 85
+            },
+            {
+              "label": "East",
+              "value": 86
+            },
+            {
+              "label": "South",
+              "value": 96
+            },
+            {
+              "label": "West",
+              "value": 101
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "cf052d47aff9d2e10c100e8122c57b80e14959ff46a9da29365f3f385fddaf13",
+      "file": "cf052d47aff9d2e10c100e8122c57b80e14959ff46a9da29365f3f385fddaf13.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "none",
+      "evidence": [
+        "North · Q1 115 ≥ 100 · Q2 85 < 100 · does not qualify",
+        "East · Q1 100 ≥ 100 · Q2 86 < 100 · does not qualify",
+        "South · Q1 108 ≥ 100 · Q2 96 < 100 · does not qualify",
+        "West · Q1 91 < 100 · Q2 101 ≥ 100 · does not qualify"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s2-both-base",
+        "seed": 2,
+        "groupId": "v1-s2",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 112,
+            "q2": 88
+          },
+          {
+            "region": "East",
+            "q1": 107,
+            "q2": 94
+          },
+          {
+            "region": "South",
+            "q1": 86,
+            "q2": 110
+          },
+          {
+            "region": "West",
+            "q1": 91,
+            "q2": 105
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "base",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 112
+            },
+            {
+              "label": "East",
+              "value": 107
+            },
+            {
+              "label": "South",
+              "value": 86
+            },
+            {
+              "label": "West",
+              "value": 91
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 88
+            },
+            {
+              "label": "East",
+              "value": 94
+            },
+            {
+              "label": "South",
+              "value": 110
+            },
+            {
+              "label": "West",
+              "value": 105
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "4f71f8b6ca30d851ef1d370eeb2faeb2cffb012b52354e279157fa243616d058",
+      "file": "4f71f8b6ca30d851ef1d370eeb2faeb2cffb012b52354e279157fa243616d058.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "none",
+      "evidence": [
+        "North · Q1 112 ≥ 100 · Q2 88 < 100 · does not qualify",
+        "East · Q1 107 ≥ 100 · Q2 94 < 100 · does not qualify",
+        "South · Q1 86 < 100 · Q2 110 ≥ 100 · does not qualify",
+        "West · Q1 91 < 100 · Q2 105 ≥ 100 · does not qualify"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s1-both-base",
+        "seed": 1,
+        "groupId": "v1-s1",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 104,
+            "q2": 102
+          },
+          {
+            "region": "East",
+            "q1": 98,
+            "q2": 108
+          },
+          {
+            "region": "South",
+            "q1": 112,
+            "q2": 100
+          },
+          {
+            "region": "West",
+            "q1": 101,
+            "q2": 95
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "base",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 104
+            },
+            {
+              "label": "East",
+              "value": 98
+            },
+            {
+              "label": "South",
+              "value": 112
+            },
+            {
+              "label": "West",
+              "value": 101
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 102
+            },
+            {
+              "label": "East",
+              "value": 108
+            },
+            {
+              "label": "South",
+              "value": 100
+            },
+            {
+              "label": "West",
+              "value": 95
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "f1f0e5898e303c9580d1d2bd6fb7b6bc1062c70b516ab7ec3d236475789c9f46",
+      "file": "f1f0e5898e303c9580d1d2bd6fb7b6bc1062c70b516ab7ec3d236475789c9f46.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "North, South",
+      "evidence": [
+        "North · Q1 104 ≥ 100 · Q2 102 ≥ 100 · qualifies",
+        "East · Q1 98 < 100 · Q2 108 ≥ 100 · does not qualify",
+        "South · Q1 112 ≥ 100 · Q2 100 ≥ 100 · qualifies",
+        "West · Q1 101 ≥ 100 · Q2 95 < 100 · does not qualify"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s9-both-data",
+        "seed": 9,
+        "groupId": "v1-s9",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 114,
+            "q2": 90
+          },
+          {
+            "region": "East",
+            "q1": 99,
+            "q2": 113
+          },
+          {
+            "region": "South",
+            "q1": 87,
+            "q2": 111
+          },
+          {
+            "region": "West",
+            "q1": 111,
+            "q2": 96
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "data",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 114
+            },
+            {
+              "label": "East",
+              "value": 99
+            },
+            {
+              "label": "South",
+              "value": 87
+            },
+            {
+              "label": "West",
+              "value": 111
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 90
+            },
+            {
+              "label": "East",
+              "value": 113
+            },
+            {
+              "label": "South",
+              "value": 111
+            },
+            {
+              "label": "West",
+              "value": 96
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "91fb6edc4f3465c2c5cc13624c1465e2f52b6e2df227ae74fe21ba9319a3398d",
+      "file": "91fb6edc4f3465c2c5cc13624c1465e2f52b6e2df227ae74fe21ba9319a3398d.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "none",
+      "evidence": [
+        "North · Q1 114 ≥ 100 · Q2 90 < 100 · does not qualify",
+        "East · Q1 99 < 100 · Q2 113 ≥ 100 · does not qualify",
+        "South · Q1 87 < 100 · Q2 111 ≥ 100 · does not qualify",
+        "West · Q1 111 ≥ 100 · Q2 96 < 100 · does not qualify"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s7-both-data",
+        "seed": 7,
+        "groupId": "v1-s7",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 106,
+            "q2": 93
+          },
+          {
+            "region": "East",
+            "q1": 103,
+            "q2": 111
+          },
+          {
+            "region": "South",
+            "q1": 100,
+            "q2": 99
+          },
+          {
+            "region": "West",
+            "q1": 89,
+            "q2": 108
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "data",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 106
+            },
+            {
+              "label": "East",
+              "value": 103
+            },
+            {
+              "label": "South",
+              "value": 100
+            },
+            {
+              "label": "West",
+              "value": 89
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 93
+            },
+            {
+              "label": "East",
+              "value": 111
+            },
+            {
+              "label": "South",
+              "value": 99
+            },
+            {
+              "label": "West",
+              "value": 108
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "a7eac3fb20f2b5fa049f46efb534c20c777ae8477e950fe9eabbf65146031378",
+      "file": "a7eac3fb20f2b5fa049f46efb534c20c777ae8477e950fe9eabbf65146031378.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "East",
+      "evidence": [
+        "North · Q1 106 ≥ 100 · Q2 93 < 100 · does not qualify",
+        "East · Q1 103 ≥ 100 · Q2 111 ≥ 100 · qualifies",
+        "South · Q1 100 ≥ 100 · Q2 99 < 100 · does not qualify",
+        "West · Q1 89 < 100 · Q2 108 ≥ 100 · does not qualify"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s1-lookup-base",
+        "seed": 1,
+        "groupId": "v1-s1",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 104,
+            "q2": 102
+          },
+          {
+            "region": "East",
+            "q1": 98,
+            "q2": 108
+          },
+          {
+            "region": "South",
+            "q1": 112,
+            "q2": 100
+          },
+          {
+            "region": "West",
+            "q1": 101,
+            "q2": 95
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "lookup",
+        "variant": "base",
+        "region": "South",
+        "quarter": "q1",
+        "question": "What was South's revenue in Q1, in thousands of dollars?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 104
+            },
+            {
+              "label": "East",
+              "value": 98
+            },
+            {
+              "label": "South",
+              "value": 112
+            },
+            {
+              "label": "West",
+              "value": 101
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 102
+            },
+            {
+              "label": "East",
+              "value": 108
+            },
+            {
+              "label": "South",
+              "value": 100
+            },
+            {
+              "label": "West",
+              "value": 95
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "f1f0e5898e303c9580d1d2bd6fb7b6bc1062c70b516ab7ec3d236475789c9f46",
+      "file": "f1f0e5898e303c9580d1d2bd6fb7b6bc1062c70b516ab7ec3d236475789c9f46.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "What was South's revenue in Q1, in thousands of dollars?\nReturn only the whole number in thousands of dollars, using digits.",
+      "answer": "112",
+      "evidence": [
+        "South · Q1 revenue = $112k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s3-lookup-base",
+        "seed": 3,
+        "groupId": "v1-s3",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 107,
+            "q2": 92
+          },
+          {
+            "region": "East",
+            "q1": 98,
+            "q2": 112
+          },
+          {
+            "region": "South",
+            "q1": 102,
+            "q2": 91
+          },
+          {
+            "region": "West",
+            "q1": 111,
+            "q2": 100
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "lookup",
+        "variant": "base",
+        "region": "East",
+        "quarter": "q2",
+        "question": "What was East's revenue in Q2, in thousands of dollars?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 107
+            },
+            {
+              "label": "East",
+              "value": 98
+            },
+            {
+              "label": "South",
+              "value": 102
+            },
+            {
+              "label": "West",
+              "value": 111
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 92
+            },
+            {
+              "label": "East",
+              "value": 112
+            },
+            {
+              "label": "South",
+              "value": 91
+            },
+            {
+              "label": "West",
+              "value": 100
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "2ee227f505a5f5c53adebad37378ffa256a7c1f60cff47efd5adac92bfe49ffe",
+      "file": "2ee227f505a5f5c53adebad37378ffa256a7c1f60cff47efd5adac92bfe49ffe.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "What was East's revenue in Q2, in thousands of dollars?\nReturn only the whole number in thousands of dollars, using digits.",
+      "answer": "112",
+      "evidence": [
+        "East · Q2 revenue = $112k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s10-lookup-base",
+        "seed": 10,
+        "groupId": "v1-s10",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 103,
+            "q2": 98
+          },
+          {
+            "region": "East",
+            "q1": 100,
+            "q2": 114
+          },
+          {
+            "region": "South",
+            "q1": 93,
+            "q2": 107
+          },
+          {
+            "region": "West",
+            "q1": 108,
+            "q2": 87
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "lookup",
+        "variant": "base",
+        "region": "East",
+        "quarter": "q2",
+        "question": "What was East's revenue in Q2, in thousands of dollars?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 103
+            },
+            {
+              "label": "East",
+              "value": 100
+            },
+            {
+              "label": "South",
+              "value": 93
+            },
+            {
+              "label": "West",
+              "value": 108
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 98
+            },
+            {
+              "label": "East",
+              "value": 114
+            },
+            {
+              "label": "South",
+              "value": 107
+            },
+            {
+              "label": "West",
+              "value": 87
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "99892811432dd4c6bdfd5675114bf1771701ff95f5f440ee2c2c1662936c9b27",
+      "file": "99892811432dd4c6bdfd5675114bf1771701ff95f5f440ee2c2c1662936c9b27.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "What was East's revenue in Q2, in thousands of dollars?\nReturn only the whole number in thousands of dollars, using digits.",
+      "answer": "114",
+      "evidence": [
+        "East · Q2 revenue = $114k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s8-lookup-base",
+        "seed": 8,
+        "groupId": "v1-s8",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 113,
+            "q2": 96
+          },
+          {
+            "region": "East",
+            "q1": 108,
+            "q2": 92
+          },
+          {
+            "region": "South",
+            "q1": 91,
+            "q2": 107
+          },
+          {
+            "region": "West",
+            "q1": 89,
+            "q2": 110
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "lookup",
+        "variant": "base",
+        "region": "North",
+        "quarter": "q2",
+        "question": "What was North's revenue in Q2, in thousands of dollars?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 113
+            },
+            {
+              "label": "East",
+              "value": 108
+            },
+            {
+              "label": "South",
+              "value": 91
+            },
+            {
+              "label": "West",
+              "value": 89
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 96
+            },
+            {
+              "label": "East",
+              "value": 92
+            },
+            {
+              "label": "South",
+              "value": 107
+            },
+            {
+              "label": "West",
+              "value": 110
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "0e8d2ba469ddb7f68a6c5de2c9045dc03540680d023101116f4b2cddd753885b",
+      "file": "0e8d2ba469ddb7f68a6c5de2c9045dc03540680d023101116f4b2cddd753885b.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "What was North's revenue in Q2, in thousands of dollars?\nReturn only the whole number in thousands of dollars, using digits.",
+      "answer": "96",
+      "evidence": [
+        "North · Q2 revenue = $96k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s7-both-base",
+        "seed": 7,
+        "groupId": "v1-s7",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 106,
+            "q2": 93
+          },
+          {
+            "region": "East",
+            "q1": 103,
+            "q2": 111
+          },
+          {
+            "region": "South",
+            "q1": 100,
+            "q2": 100
+          },
+          {
+            "region": "West",
+            "q1": 89,
+            "q2": 108
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "base",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 106
+            },
+            {
+              "label": "East",
+              "value": 103
+            },
+            {
+              "label": "South",
+              "value": 100
+            },
+            {
+              "label": "West",
+              "value": 89
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 93
+            },
+            {
+              "label": "East",
+              "value": 111
+            },
+            {
+              "label": "South",
+              "value": 100
+            },
+            {
+              "label": "West",
+              "value": 108
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "e05280d633db6d540f50881ba552285e70a8509eb22134f4c32c1360527a5f6d",
+      "file": "e05280d633db6d540f50881ba552285e70a8509eb22134f4c32c1360527a5f6d.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "East, South",
+      "evidence": [
+        "North · Q1 106 ≥ 100 · Q2 93 < 100 · does not qualify",
+        "East · Q1 103 ≥ 100 · Q2 111 ≥ 100 · qualifies",
+        "South · Q1 100 ≥ 100 · Q2 100 ≥ 100 · qualifies",
+        "West · Q1 89 < 100 · Q2 108 ≥ 100 · does not qualify"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s2-both-layout",
+        "seed": 2,
+        "groupId": "v1-s2",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 112,
+            "q2": 88
+          },
+          {
+            "region": "East",
+            "q1": 107,
+            "q2": 94
+          },
+          {
+            "region": "South",
+            "q1": 86,
+            "q2": 110
+          },
+          {
+            "region": "West",
+            "q1": 91,
+            "q2": 105
+          }
+        ],
+        "quarters": [
+          "q2",
+          "q1"
+        ],
+        "family": "both",
+        "variant": "layout",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 88
+            },
+            {
+              "label": "East",
+              "value": 94
+            },
+            {
+              "label": "South",
+              "value": 110
+            },
+            {
+              "label": "West",
+              "value": 105
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 112
+            },
+            {
+              "label": "East",
+              "value": 107
+            },
+            {
+              "label": "South",
+              "value": 86
+            },
+            {
+              "label": "West",
+              "value": 91
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "c12930b0325df8002e8960348ef46b8f0ce3e1c8a6dabbbd261cce65543fa551",
+      "file": "c12930b0325df8002e8960348ef46b8f0ce3e1c8a6dabbbd261cce65543fa551.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "none",
+      "evidence": [
+        "North · Q1 112 ≥ 100 · Q2 88 < 100 · does not qualify",
+        "East · Q1 107 ≥ 100 · Q2 94 < 100 · does not qualify",
+        "South · Q1 86 < 100 · Q2 110 ≥ 100 · does not qualify",
+        "West · Q1 91 < 100 · Q2 105 ≥ 100 · does not qualify"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s2-comparison-base",
+        "seed": 2,
+        "groupId": "v1-s2",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 112,
+            "q2": 88
+          },
+          {
+            "region": "East",
+            "q1": 107,
+            "q2": 94
+          },
+          {
+            "region": "South",
+            "q1": 86,
+            "q2": 110
+          },
+          {
+            "region": "West",
+            "q1": 91,
+            "q2": 105
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "comparison",
+        "variant": "base",
+        "quarter": "q2",
+        "regions": [
+          "East",
+          "West"
+        ],
+        "question": "Which region earned more revenue in Q2, East or West?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 112
+            },
+            {
+              "label": "East",
+              "value": 107
+            },
+            {
+              "label": "South",
+              "value": 86
+            },
+            {
+              "label": "West",
+              "value": 91
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 88
+            },
+            {
+              "label": "East",
+              "value": 94
+            },
+            {
+              "label": "South",
+              "value": 110
+            },
+            {
+              "label": "West",
+              "value": 105
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "4f71f8b6ca30d851ef1d370eeb2faeb2cffb012b52354e279157fa243616d058",
+      "file": "4f71f8b6ca30d851ef1d370eeb2faeb2cffb012b52354e279157fa243616d058.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which region earned more revenue in Q2, East or West?\nReturn only the region name.",
+      "answer": "West",
+      "evidence": [
+        "Q2 · West $105k > East $94k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s5-both-data",
+        "seed": 5,
+        "groupId": "v1-s5",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 99,
+            "q2": 112
+          },
+          {
+            "region": "East",
+            "q1": 90,
+            "q2": 101
+          },
+          {
+            "region": "South",
+            "q1": 109,
+            "q2": 89
+          },
+          {
+            "region": "West",
+            "q1": 107,
+            "q2": 103
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "data",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 99
+            },
+            {
+              "label": "East",
+              "value": 90
+            },
+            {
+              "label": "South",
+              "value": 109
+            },
+            {
+              "label": "West",
+              "value": 107
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 112
+            },
+            {
+              "label": "East",
+              "value": 101
+            },
+            {
+              "label": "South",
+              "value": 89
+            },
+            {
+              "label": "West",
+              "value": 103
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "0922d0adf686ad49980f6bc8d176fba3f08c37268be057eae22389d878a2b0c0",
+      "file": "0922d0adf686ad49980f6bc8d176fba3f08c37268be057eae22389d878a2b0c0.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "West",
+      "evidence": [
+        "North · Q1 99 < 100 · Q2 112 ≥ 100 · does not qualify",
+        "East · Q1 90 < 100 · Q2 101 ≥ 100 · does not qualify",
+        "South · Q1 109 ≥ 100 · Q2 89 < 100 · does not qualify",
+        "West · Q1 107 ≥ 100 · Q2 103 ≥ 100 · qualifies"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s8-both-base",
+        "seed": 8,
+        "groupId": "v1-s8",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 113,
+            "q2": 96
+          },
+          {
+            "region": "East",
+            "q1": 108,
+            "q2": 92
+          },
+          {
+            "region": "South",
+            "q1": 91,
+            "q2": 107
+          },
+          {
+            "region": "West",
+            "q1": 89,
+            "q2": 110
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "base",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 113
+            },
+            {
+              "label": "East",
+              "value": 108
+            },
+            {
+              "label": "South",
+              "value": 91
+            },
+            {
+              "label": "West",
+              "value": 89
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 96
+            },
+            {
+              "label": "East",
+              "value": 92
+            },
+            {
+              "label": "South",
+              "value": 107
+            },
+            {
+              "label": "West",
+              "value": 110
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "0e8d2ba469ddb7f68a6c5de2c9045dc03540680d023101116f4b2cddd753885b",
+      "file": "0e8d2ba469ddb7f68a6c5de2c9045dc03540680d023101116f4b2cddd753885b.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "none",
+      "evidence": [
+        "North · Q1 113 ≥ 100 · Q2 96 < 100 · does not qualify",
+        "East · Q1 108 ≥ 100 · Q2 92 < 100 · does not qualify",
+        "South · Q1 91 < 100 · Q2 107 ≥ 100 · does not qualify",
+        "West · Q1 89 < 100 · Q2 110 ≥ 100 · does not qualify"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s3-both-base",
+        "seed": 3,
+        "groupId": "v1-s3",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 107,
+            "q2": 92
+          },
+          {
+            "region": "East",
+            "q1": 98,
+            "q2": 112
+          },
+          {
+            "region": "South",
+            "q1": 102,
+            "q2": 91
+          },
+          {
+            "region": "West",
+            "q1": 111,
+            "q2": 100
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "base",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 107
+            },
+            {
+              "label": "East",
+              "value": 98
+            },
+            {
+              "label": "South",
+              "value": 102
+            },
+            {
+              "label": "West",
+              "value": 111
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 92
+            },
+            {
+              "label": "East",
+              "value": 112
+            },
+            {
+              "label": "South",
+              "value": 91
+            },
+            {
+              "label": "West",
+              "value": 100
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "2ee227f505a5f5c53adebad37378ffa256a7c1f60cff47efd5adac92bfe49ffe",
+      "file": "2ee227f505a5f5c53adebad37378ffa256a7c1f60cff47efd5adac92bfe49ffe.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "West",
+      "evidence": [
+        "North · Q1 107 ≥ 100 · Q2 92 < 100 · does not qualify",
+        "East · Q1 98 < 100 · Q2 112 ≥ 100 · does not qualify",
+        "South · Q1 102 ≥ 100 · Q2 91 < 100 · does not qualify",
+        "West · Q1 111 ≥ 100 · Q2 100 ≥ 100 · qualifies"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s2-both-data",
+        "seed": 2,
+        "groupId": "v1-s2",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 112,
+            "q2": 88
+          },
+          {
+            "region": "East",
+            "q1": 107,
+            "q2": 94
+          },
+          {
+            "region": "South",
+            "q1": 86,
+            "q2": 110
+          },
+          {
+            "region": "West",
+            "q1": 100,
+            "q2": 105
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "data",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 112
+            },
+            {
+              "label": "East",
+              "value": 107
+            },
+            {
+              "label": "South",
+              "value": 86
+            },
+            {
+              "label": "West",
+              "value": 100
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 88
+            },
+            {
+              "label": "East",
+              "value": 94
+            },
+            {
+              "label": "South",
+              "value": 110
+            },
+            {
+              "label": "West",
+              "value": 105
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "d37d229605f2b2388c53710cf30052f093a33cca58ace7747cd514e92ffa2c41",
+      "file": "d37d229605f2b2388c53710cf30052f093a33cca58ace7747cd514e92ffa2c41.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "West",
+      "evidence": [
+        "North · Q1 112 ≥ 100 · Q2 88 < 100 · does not qualify",
+        "East · Q1 107 ≥ 100 · Q2 94 < 100 · does not qualify",
+        "South · Q1 86 < 100 · Q2 110 ≥ 100 · does not qualify",
+        "West · Q1 100 ≥ 100 · Q2 105 ≥ 100 · qualifies"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s7-lookup-base",
+        "seed": 7,
+        "groupId": "v1-s7",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 106,
+            "q2": 93
+          },
+          {
+            "region": "East",
+            "q1": 103,
+            "q2": 111
+          },
+          {
+            "region": "South",
+            "q1": 100,
+            "q2": 100
+          },
+          {
+            "region": "West",
+            "q1": 89,
+            "q2": 108
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "lookup",
+        "variant": "base",
+        "region": "South",
+        "quarter": "q1",
+        "question": "What was South's revenue in Q1, in thousands of dollars?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 106
+            },
+            {
+              "label": "East",
+              "value": 103
+            },
+            {
+              "label": "South",
+              "value": 100
+            },
+            {
+              "label": "West",
+              "value": 89
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 93
+            },
+            {
+              "label": "East",
+              "value": 111
+            },
+            {
+              "label": "South",
+              "value": 100
+            },
+            {
+              "label": "West",
+              "value": 108
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "e05280d633db6d540f50881ba552285e70a8509eb22134f4c32c1360527a5f6d",
+      "file": "e05280d633db6d540f50881ba552285e70a8509eb22134f4c32c1360527a5f6d.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "What was South's revenue in Q1, in thousands of dollars?\nReturn only the whole number in thousands of dollars, using digits.",
+      "answer": "100",
+      "evidence": [
+        "South · Q1 revenue = $100k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s5-comparison-base",
+        "seed": 5,
+        "groupId": "v1-s5",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 111,
+            "q2": 112
+          },
+          {
+            "region": "East",
+            "q1": 90,
+            "q2": 101
+          },
+          {
+            "region": "South",
+            "q1": 109,
+            "q2": 89
+          },
+          {
+            "region": "West",
+            "q1": 107,
+            "q2": 103
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "comparison",
+        "variant": "base",
+        "quarter": "q1",
+        "regions": [
+          "West",
+          "North"
+        ],
+        "question": "Which region earned more revenue in Q1, West or North?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 111
+            },
+            {
+              "label": "East",
+              "value": 90
+            },
+            {
+              "label": "South",
+              "value": 109
+            },
+            {
+              "label": "West",
+              "value": 107
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 112
+            },
+            {
+              "label": "East",
+              "value": 101
+            },
+            {
+              "label": "South",
+              "value": 89
+            },
+            {
+              "label": "West",
+              "value": 103
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "7ff71da685ef27ec93117efba88d3a37319ddedbfbfbe8812704f5656425bb01",
+      "file": "7ff71da685ef27ec93117efba88d3a37319ddedbfbfbe8812704f5656425bb01.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which region earned more revenue in Q1, West or North?\nReturn only the region name.",
+      "answer": "North",
+      "evidence": [
+        "Q1 · North $111k > West $107k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s4-lookup-base",
+        "seed": 4,
+        "groupId": "v1-s4",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 98,
+            "q2": 105
+          },
+          {
+            "region": "East",
+            "q1": 109,
+            "q2": 112
+          },
+          {
+            "region": "South",
+            "q1": 101,
+            "q2": 85
+          },
+          {
+            "region": "West",
+            "q1": 96,
+            "q2": 108
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "lookup",
+        "variant": "base",
+        "region": "South",
+        "quarter": "q2",
+        "question": "What was South's revenue in Q2, in thousands of dollars?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 98
+            },
+            {
+              "label": "East",
+              "value": 109
+            },
+            {
+              "label": "South",
+              "value": 101
+            },
+            {
+              "label": "West",
+              "value": 96
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 105
+            },
+            {
+              "label": "East",
+              "value": 112
+            },
+            {
+              "label": "South",
+              "value": 85
+            },
+            {
+              "label": "West",
+              "value": 108
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "d7afa8b5fbc82926fa2dd4a134d8b1d602061df87681996b3e2ddd73346a127d",
+      "file": "d7afa8b5fbc82926fa2dd4a134d8b1d602061df87681996b3e2ddd73346a127d.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "What was South's revenue in Q2, in thousands of dollars?\nReturn only the whole number in thousands of dollars, using digits.",
+      "answer": "85",
+      "evidence": [
+        "South · Q2 revenue = $85k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s10-comparison-base",
+        "seed": 10,
+        "groupId": "v1-s10",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 103,
+            "q2": 98
+          },
+          {
+            "region": "East",
+            "q1": 100,
+            "q2": 114
+          },
+          {
+            "region": "South",
+            "q1": 93,
+            "q2": 107
+          },
+          {
+            "region": "West",
+            "q1": 108,
+            "q2": 87
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "comparison",
+        "variant": "base",
+        "quarter": "q1",
+        "regions": [
+          "West",
+          "South"
+        ],
+        "question": "Which region earned more revenue in Q1, West or South?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 103
+            },
+            {
+              "label": "East",
+              "value": 100
+            },
+            {
+              "label": "South",
+              "value": 93
+            },
+            {
+              "label": "West",
+              "value": 108
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 98
+            },
+            {
+              "label": "East",
+              "value": 114
+            },
+            {
+              "label": "South",
+              "value": 107
+            },
+            {
+              "label": "West",
+              "value": 87
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "99892811432dd4c6bdfd5675114bf1771701ff95f5f440ee2c2c1662936c9b27",
+      "file": "99892811432dd4c6bdfd5675114bf1771701ff95f5f440ee2c2c1662936c9b27.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which region earned more revenue in Q1, West or South?\nReturn only the region name.",
+      "answer": "West",
+      "evidence": [
+        "Q1 · West $108k > South $93k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s3-both-layout",
+        "seed": 3,
+        "groupId": "v1-s3",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 107,
+            "q2": 92
+          },
+          {
+            "region": "East",
+            "q1": 98,
+            "q2": 112
+          },
+          {
+            "region": "South",
+            "q1": 102,
+            "q2": 91
+          },
+          {
+            "region": "West",
+            "q1": 111,
+            "q2": 100
+          }
+        ],
+        "quarters": [
+          "q2",
+          "q1"
+        ],
+        "family": "both",
+        "variant": "layout",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 92
+            },
+            {
+              "label": "East",
+              "value": 112
+            },
+            {
+              "label": "South",
+              "value": 91
+            },
+            {
+              "label": "West",
+              "value": 100
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 107
+            },
+            {
+              "label": "East",
+              "value": 98
+            },
+            {
+              "label": "South",
+              "value": 102
+            },
+            {
+              "label": "West",
+              "value": 111
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "2af63fe2c64b915a241b9a4d2b45441bda80491d214152444c047ca7382b3e80",
+      "file": "2af63fe2c64b915a241b9a4d2b45441bda80491d214152444c047ca7382b3e80.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "West",
+      "evidence": [
+        "North · Q1 107 ≥ 100 · Q2 92 < 100 · does not qualify",
+        "East · Q1 98 < 100 · Q2 112 ≥ 100 · does not qualify",
+        "South · Q1 102 ≥ 100 · Q2 91 < 100 · does not qualify",
+        "West · Q1 111 ≥ 100 · Q2 100 ≥ 100 · qualifies"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s4-both-base",
+        "seed": 4,
+        "groupId": "v1-s4",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 98,
+            "q2": 105
+          },
+          {
+            "region": "East",
+            "q1": 109,
+            "q2": 112
+          },
+          {
+            "region": "South",
+            "q1": 101,
+            "q2": 85
+          },
+          {
+            "region": "West",
+            "q1": 96,
+            "q2": 108
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "base",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 98
+            },
+            {
+              "label": "East",
+              "value": 109
+            },
+            {
+              "label": "South",
+              "value": 101
+            },
+            {
+              "label": "West",
+              "value": 96
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 105
+            },
+            {
+              "label": "East",
+              "value": 112
+            },
+            {
+              "label": "South",
+              "value": 85
+            },
+            {
+              "label": "West",
+              "value": 108
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "d7afa8b5fbc82926fa2dd4a134d8b1d602061df87681996b3e2ddd73346a127d",
+      "file": "d7afa8b5fbc82926fa2dd4a134d8b1d602061df87681996b3e2ddd73346a127d.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "East",
+      "evidence": [
+        "North · Q1 98 < 100 · Q2 105 ≥ 100 · does not qualify",
+        "East · Q1 109 ≥ 100 · Q2 112 ≥ 100 · qualifies",
+        "South · Q1 101 ≥ 100 · Q2 85 < 100 · does not qualify",
+        "West · Q1 96 < 100 · Q2 108 ≥ 100 · does not qualify"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s9-both-base",
+        "seed": 9,
+        "groupId": "v1-s9",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 114,
+            "q2": 90
+          },
+          {
+            "region": "East",
+            "q1": 103,
+            "q2": 113
+          },
+          {
+            "region": "South",
+            "q1": 87,
+            "q2": 111
+          },
+          {
+            "region": "West",
+            "q1": 111,
+            "q2": 96
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "base",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 114
+            },
+            {
+              "label": "East",
+              "value": 103
+            },
+            {
+              "label": "South",
+              "value": 87
+            },
+            {
+              "label": "West",
+              "value": 111
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 90
+            },
+            {
+              "label": "East",
+              "value": 113
+            },
+            {
+              "label": "South",
+              "value": 111
+            },
+            {
+              "label": "West",
+              "value": 96
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "d97a694acb818d0a6a7c38bac5ba19449470a185d287572fb039d2272e6ff696",
+      "file": "d97a694acb818d0a6a7c38bac5ba19449470a185d287572fb039d2272e6ff696.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "East",
+      "evidence": [
+        "North · Q1 114 ≥ 100 · Q2 90 < 100 · does not qualify",
+        "East · Q1 103 ≥ 100 · Q2 113 ≥ 100 · qualifies",
+        "South · Q1 87 < 100 · Q2 111 ≥ 100 · does not qualify",
+        "West · Q1 111 ≥ 100 · Q2 96 < 100 · does not qualify"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s5-lookup-base",
+        "seed": 5,
+        "groupId": "v1-s5",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 111,
+            "q2": 112
+          },
+          {
+            "region": "East",
+            "q1": 90,
+            "q2": 101
+          },
+          {
+            "region": "South",
+            "q1": 109,
+            "q2": 89
+          },
+          {
+            "region": "West",
+            "q1": 107,
+            "q2": 103
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "lookup",
+        "variant": "base",
+        "region": "North",
+        "quarter": "q1",
+        "question": "What was North's revenue in Q1, in thousands of dollars?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 111
+            },
+            {
+              "label": "East",
+              "value": 90
+            },
+            {
+              "label": "South",
+              "value": 109
+            },
+            {
+              "label": "West",
+              "value": 107
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 112
+            },
+            {
+              "label": "East",
+              "value": 101
+            },
+            {
+              "label": "South",
+              "value": 89
+            },
+            {
+              "label": "West",
+              "value": 103
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "7ff71da685ef27ec93117efba88d3a37319ddedbfbfbe8812704f5656425bb01",
+      "file": "7ff71da685ef27ec93117efba88d3a37319ddedbfbfbe8812704f5656425bb01.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "What was North's revenue in Q1, in thousands of dollars?\nReturn only the whole number in thousands of dollars, using digits.",
+      "answer": "111",
+      "evidence": [
+        "North · Q1 revenue = $111k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s10-both-base",
+        "seed": 10,
+        "groupId": "v1-s10",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 103,
+            "q2": 98
+          },
+          {
+            "region": "East",
+            "q1": 100,
+            "q2": 114
+          },
+          {
+            "region": "South",
+            "q1": 93,
+            "q2": 107
+          },
+          {
+            "region": "West",
+            "q1": 108,
+            "q2": 87
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "base",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 103
+            },
+            {
+              "label": "East",
+              "value": 100
+            },
+            {
+              "label": "South",
+              "value": 93
+            },
+            {
+              "label": "West",
+              "value": 108
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 98
+            },
+            {
+              "label": "East",
+              "value": 114
+            },
+            {
+              "label": "South",
+              "value": 107
+            },
+            {
+              "label": "West",
+              "value": 87
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "99892811432dd4c6bdfd5675114bf1771701ff95f5f440ee2c2c1662936c9b27",
+      "file": "99892811432dd4c6bdfd5675114bf1771701ff95f5f440ee2c2c1662936c9b27.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "East",
+      "evidence": [
+        "North · Q1 103 ≥ 100 · Q2 98 < 100 · does not qualify",
+        "East · Q1 100 ≥ 100 · Q2 114 ≥ 100 · qualifies",
+        "South · Q1 93 < 100 · Q2 107 ≥ 100 · does not qualify",
+        "West · Q1 108 ≥ 100 · Q2 87 < 100 · does not qualify"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s9-comparison-base",
+        "seed": 9,
+        "groupId": "v1-s9",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 114,
+            "q2": 90
+          },
+          {
+            "region": "East",
+            "q1": 103,
+            "q2": 113
+          },
+          {
+            "region": "South",
+            "q1": 87,
+            "q2": 111
+          },
+          {
+            "region": "West",
+            "q1": 111,
+            "q2": 96
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "comparison",
+        "variant": "base",
+        "quarter": "q2",
+        "regions": [
+          "South",
+          "East"
+        ],
+        "question": "Which region earned more revenue in Q2, South or East?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 114
+            },
+            {
+              "label": "East",
+              "value": 103
+            },
+            {
+              "label": "South",
+              "value": 87
+            },
+            {
+              "label": "West",
+              "value": 111
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 90
+            },
+            {
+              "label": "East",
+              "value": 113
+            },
+            {
+              "label": "South",
+              "value": 111
+            },
+            {
+              "label": "West",
+              "value": 96
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "d97a694acb818d0a6a7c38bac5ba19449470a185d287572fb039d2272e6ff696",
+      "file": "d97a694acb818d0a6a7c38bac5ba19449470a185d287572fb039d2272e6ff696.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which region earned more revenue in Q2, South or East?\nReturn only the region name.",
+      "answer": "East",
+      "evidence": [
+        "Q2 · East $113k > South $111k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s9-lookup-base",
+        "seed": 9,
+        "groupId": "v1-s9",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 114,
+            "q2": 90
+          },
+          {
+            "region": "East",
+            "q1": 103,
+            "q2": 113
+          },
+          {
+            "region": "South",
+            "q1": 87,
+            "q2": 111
+          },
+          {
+            "region": "West",
+            "q1": 111,
+            "q2": 96
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "lookup",
+        "variant": "base",
+        "region": "West",
+        "quarter": "q1",
+        "question": "What was West's revenue in Q1, in thousands of dollars?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 114
+            },
+            {
+              "label": "East",
+              "value": 103
+            },
+            {
+              "label": "South",
+              "value": 87
+            },
+            {
+              "label": "West",
+              "value": 111
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 90
+            },
+            {
+              "label": "East",
+              "value": 113
+            },
+            {
+              "label": "South",
+              "value": 111
+            },
+            {
+              "label": "West",
+              "value": 96
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "d97a694acb818d0a6a7c38bac5ba19449470a185d287572fb039d2272e6ff696",
+      "file": "d97a694acb818d0a6a7c38bac5ba19449470a185d287572fb039d2272e6ff696.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "What was West's revenue in Q1, in thousands of dollars?\nReturn only the whole number in thousands of dollars, using digits.",
+      "answer": "111",
+      "evidence": [
+        "West · Q1 revenue = $111k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s4-both-layout",
+        "seed": 4,
+        "groupId": "v1-s4",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 98,
+            "q2": 105
+          },
+          {
+            "region": "East",
+            "q1": 109,
+            "q2": 112
+          },
+          {
+            "region": "South",
+            "q1": 101,
+            "q2": 85
+          },
+          {
+            "region": "West",
+            "q1": 96,
+            "q2": 108
+          }
+        ],
+        "quarters": [
+          "q2",
+          "q1"
+        ],
+        "family": "both",
+        "variant": "layout",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 105
+            },
+            {
+              "label": "East",
+              "value": 112
+            },
+            {
+              "label": "South",
+              "value": 85
+            },
+            {
+              "label": "West",
+              "value": 108
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 98
+            },
+            {
+              "label": "East",
+              "value": 109
+            },
+            {
+              "label": "South",
+              "value": 101
+            },
+            {
+              "label": "West",
+              "value": 96
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "02c3a8459f4ed8ce503e42ab221e46889df0b8345610aa8066948fab69f40a43",
+      "file": "02c3a8459f4ed8ce503e42ab221e46889df0b8345610aa8066948fab69f40a43.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "East",
+      "evidence": [
+        "North · Q1 98 < 100 · Q2 105 ≥ 100 · does not qualify",
+        "East · Q1 109 ≥ 100 · Q2 112 ≥ 100 · qualifies",
+        "South · Q1 101 ≥ 100 · Q2 85 < 100 · does not qualify",
+        "West · Q1 96 < 100 · Q2 108 ≥ 100 · does not qualify"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s6-lookup-base",
+        "seed": 6,
+        "groupId": "v1-s6",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 115,
+            "q2": 85
+          },
+          {
+            "region": "East",
+            "q1": 100,
+            "q2": 86
+          },
+          {
+            "region": "South",
+            "q1": 108,
+            "q2": 96
+          },
+          {
+            "region": "West",
+            "q1": 91,
+            "q2": 101
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "lookup",
+        "variant": "base",
+        "region": "East",
+        "quarter": "q2",
+        "question": "What was East's revenue in Q2, in thousands of dollars?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 115
+            },
+            {
+              "label": "East",
+              "value": 100
+            },
+            {
+              "label": "South",
+              "value": 108
+            },
+            {
+              "label": "West",
+              "value": 91
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 85
+            },
+            {
+              "label": "East",
+              "value": 86
+            },
+            {
+              "label": "South",
+              "value": 96
+            },
+            {
+              "label": "West",
+              "value": 101
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "cf052d47aff9d2e10c100e8122c57b80e14959ff46a9da29365f3f385fddaf13",
+      "file": "cf052d47aff9d2e10c100e8122c57b80e14959ff46a9da29365f3f385fddaf13.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "What was East's revenue in Q2, in thousands of dollars?\nReturn only the whole number in thousands of dollars, using digits.",
+      "answer": "86",
+      "evidence": [
+        "East · Q2 revenue = $86k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s8-both-layout",
+        "seed": 8,
+        "groupId": "v1-s8",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 113,
+            "q2": 96
+          },
+          {
+            "region": "East",
+            "q1": 108,
+            "q2": 92
+          },
+          {
+            "region": "South",
+            "q1": 91,
+            "q2": 107
+          },
+          {
+            "region": "West",
+            "q1": 89,
+            "q2": 110
+          }
+        ],
+        "quarters": [
+          "q2",
+          "q1"
+        ],
+        "family": "both",
+        "variant": "layout",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 96
+            },
+            {
+              "label": "East",
+              "value": 92
+            },
+            {
+              "label": "South",
+              "value": 107
+            },
+            {
+              "label": "West",
+              "value": 110
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 113
+            },
+            {
+              "label": "East",
+              "value": 108
+            },
+            {
+              "label": "South",
+              "value": 91
+            },
+            {
+              "label": "West",
+              "value": 89
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "f89c53f0fdcf64815fd177333e14dd191c4d7f6377a5ce1910b4870c808266b6",
+      "file": "f89c53f0fdcf64815fd177333e14dd191c4d7f6377a5ce1910b4870c808266b6.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "none",
+      "evidence": [
+        "North · Q1 113 ≥ 100 · Q2 96 < 100 · does not qualify",
+        "East · Q1 108 ≥ 100 · Q2 92 < 100 · does not qualify",
+        "South · Q1 91 < 100 · Q2 107 ≥ 100 · does not qualify",
+        "West · Q1 89 < 100 · Q2 110 ≥ 100 · does not qualify"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s2-lookup-base",
+        "seed": 2,
+        "groupId": "v1-s2",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 112,
+            "q2": 88
+          },
+          {
+            "region": "East",
+            "q1": 107,
+            "q2": 94
+          },
+          {
+            "region": "South",
+            "q1": 86,
+            "q2": 110
+          },
+          {
+            "region": "West",
+            "q1": 91,
+            "q2": 105
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "lookup",
+        "variant": "base",
+        "region": "South",
+        "quarter": "q1",
+        "question": "What was South's revenue in Q1, in thousands of dollars?"
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 112
+            },
+            {
+              "label": "East",
+              "value": 107
+            },
+            {
+              "label": "South",
+              "value": 86
+            },
+            {
+              "label": "West",
+              "value": 91
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 88
+            },
+            {
+              "label": "East",
+              "value": 94
+            },
+            {
+              "label": "South",
+              "value": 110
+            },
+            {
+              "label": "West",
+              "value": 105
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "4f71f8b6ca30d851ef1d370eeb2faeb2cffb012b52354e279157fa243616d058",
+      "file": "4f71f8b6ca30d851ef1d370eeb2faeb2cffb012b52354e279157fa243616d058.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "What was South's revenue in Q1, in thousands of dollars?\nReturn only the whole number in thousands of dollars, using digits.",
+      "answer": "86",
+      "evidence": [
+        "South · Q1 revenue = $86k"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s10-both-data",
+        "seed": 10,
+        "groupId": "v1-s10",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 103,
+            "q2": 98
+          },
+          {
+            "region": "East",
+            "q1": 100,
+            "q2": 114
+          },
+          {
+            "region": "South",
+            "q1": 93,
+            "q2": 107
+          },
+          {
+            "region": "West",
+            "q1": 108,
+            "q2": 100
+          }
+        ],
+        "quarters": [
+          "q1",
+          "q2"
+        ],
+        "family": "both",
+        "variant": "data",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 103
+            },
+            {
+              "label": "East",
+              "value": 100
+            },
+            {
+              "label": "South",
+              "value": 93
+            },
+            {
+              "label": "West",
+              "value": 108
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 98
+            },
+            {
+              "label": "East",
+              "value": 114
+            },
+            {
+              "label": "South",
+              "value": 107
+            },
+            {
+              "label": "West",
+              "value": 100
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "930e31368797fc63a62c6c3102cfc54da7ac9ec7e33aebdbe9c8c34a38fe8d95",
+      "file": "930e31368797fc63a62c6c3102cfc54da7ac9ec7e33aebdbe9c8c34a38fe8d95.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "East, West",
+      "evidence": [
+        "North · Q1 103 ≥ 100 · Q2 98 < 100 · does not qualify",
+        "East · Q1 100 ≥ 100 · Q2 114 ≥ 100 · qualifies",
+        "South · Q1 93 < 100 · Q2 107 ≥ 100 · does not qualify",
+        "West · Q1 108 ≥ 100 · Q2 100 ≥ 100 · qualifies"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s6-both-layout",
+        "seed": 6,
+        "groupId": "v1-s6",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 115,
+            "q2": 85
+          },
+          {
+            "region": "East",
+            "q1": 100,
+            "q2": 86
+          },
+          {
+            "region": "South",
+            "q1": 108,
+            "q2": 96
+          },
+          {
+            "region": "West",
+            "q1": 91,
+            "q2": 101
+          }
+        ],
+        "quarters": [
+          "q2",
+          "q1"
+        ],
+        "family": "both",
+        "variant": "layout",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 85
+            },
+            {
+              "label": "East",
+              "value": 86
+            },
+            {
+              "label": "South",
+              "value": 96
+            },
+            {
+              "label": "West",
+              "value": 101
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 115
+            },
+            {
+              "label": "East",
+              "value": 100
+            },
+            {
+              "label": "South",
+              "value": 108
+            },
+            {
+              "label": "West",
+              "value": 91
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "cdc3674b95c44f973cccae3654ddc5f10bb2207ef979677cfbde410418804499",
+      "file": "cdc3674b95c44f973cccae3654ddc5f10bb2207ef979677cfbde410418804499.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "none",
+      "evidence": [
+        "North · Q1 115 ≥ 100 · Q2 85 < 100 · does not qualify",
+        "East · Q1 100 ≥ 100 · Q2 86 < 100 · does not qualify",
+        "South · Q1 108 ≥ 100 · Q2 96 < 100 · does not qualify",
+        "West · Q1 91 < 100 · Q2 101 ≥ 100 · does not qualify"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s5-both-layout",
+        "seed": 5,
+        "groupId": "v1-s5",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 111,
+            "q2": 112
+          },
+          {
+            "region": "East",
+            "q1": 90,
+            "q2": 101
+          },
+          {
+            "region": "South",
+            "q1": 109,
+            "q2": 89
+          },
+          {
+            "region": "West",
+            "q1": 107,
+            "q2": 103
+          }
+        ],
+        "quarters": [
+          "q2",
+          "q1"
+        ],
+        "family": "both",
+        "variant": "layout",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 112
+            },
+            {
+              "label": "East",
+              "value": 101
+            },
+            {
+              "label": "South",
+              "value": 89
+            },
+            {
+              "label": "West",
+              "value": 103
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 111
+            },
+            {
+              "label": "East",
+              "value": 90
+            },
+            {
+              "label": "South",
+              "value": 109
+            },
+            {
+              "label": "West",
+              "value": 107
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "b962c5656ad5b698c8a728ec57effdb8a00a23da07e0050885dc1d9550eb200c",
+      "file": "b962c5656ad5b698c8a728ec57effdb8a00a23da07e0050885dc1d9550eb200c.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "North, West",
+      "evidence": [
+        "North · Q1 111 ≥ 100 · Q2 112 ≥ 100 · qualifies",
+        "East · Q1 90 < 100 · Q2 101 ≥ 100 · does not qualify",
+        "South · Q1 109 ≥ 100 · Q2 89 < 100 · does not qualify",
+        "West · Q1 107 ≥ 100 · Q2 103 ≥ 100 · qualifies"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    },
+    {
+      "task": {
+        "id": "v1-s9-both-layout",
+        "seed": 9,
+        "groupId": "v1-s9",
+        "version": "1",
+        "target": 100,
+        "rows": [
+          {
+            "region": "North",
+            "q1": 114,
+            "q2": 90
+          },
+          {
+            "region": "East",
+            "q1": 103,
+            "q2": 113
+          },
+          {
+            "region": "South",
+            "q1": 87,
+            "q2": 111
+          },
+          {
+            "region": "West",
+            "q1": 111,
+            "q2": 96
+          }
+        ],
+        "quarters": [
+          "q2",
+          "q1"
+        ],
+        "family": "both",
+        "variant": "layout",
+        "question": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
+      },
+      "charts": [
+        {
+          "type": "bar",
+          "id": "q2",
+          "title": "Q2 revenue",
+          "color": "#287067",
+          "data": [
+            {
+              "label": "North",
+              "value": 90
+            },
+            {
+              "label": "East",
+              "value": 113
+            },
+            {
+              "label": "South",
+              "value": 111
+            },
+            {
+              "label": "West",
+              "value": 96
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "id": "q1",
+          "title": "Q1 revenue",
+          "color": "#315e88",
+          "data": [
+            {
+              "label": "North",
+              "value": 114
+            },
+            {
+              "label": "East",
+              "value": 103
+            },
+            {
+              "label": "South",
+              "value": 87
+            },
+            {
+              "label": "West",
+              "value": 111
+            }
+          ]
+        }
+      ],
+      "dashboardSpec": {
+        "version": "1",
+        "width": 1104,
+        "height": 432,
+        "axisMin": 0,
+        "axisMax": 120,
+        "unit": "$k"
+      },
+      "imageHash": "1dec0b4dcc46e066865ad4bba7804ddf67725945cd30a97bdf4d59ed88294909",
+      "file": "1dec0b4dcc46e066865ad4bba7804ddf67725945cd30a97bdf4d59ed88294909.png",
+      "model": "gemini-3.8-flash",
+      "settings": {
+        "temperature": 0
+      },
+      "prompt": "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none.\nReturn only comma-separated region names, or none.",
+      "answer": "East",
+      "evidence": [
+        "North · Q1 114 ≥ 100 · Q2 90 < 100 · does not qualify",
+        "East · Q1 103 ≥ 100 · Q2 113 ≥ 100 · qualifies",
+        "South · Q1 87 < 100 · Q2 111 ≥ 100 · does not qualify",
+        "West · Q1 111 ≥ 100 · Q2 96 < 100 · does not qualify"
+      ],
+      "status": "provider_error",
+      "error": "Model service returned 429 (RESOURCE_EXHAUSTED) for gemini-3.8-flash after 4 attempts.",
+      "raw": null,
+      "parsed": null
+    }
+  ],
+  "report": {
+    "groups": 10,
+    "overall": {
+      "attempted": 50,
+      "completed": 7,
+      "correct": 7,
+      "incorrect": 0,
+      "malformed": 0,
+      "providerErrors": 43
+    },
+    "families": {
+      "comparison": {
+        "attempted": 10,
+        "completed": 2,
+        "correct": 2,
+        "incorrect": 0,
+        "malformed": 0,
+        "providerErrors": 8
+      },
+      "both": {
+        "attempted": 30,
+        "completed": 5,
+        "correct": 5,
+        "incorrect": 0,
+        "malformed": 0,
+        "providerErrors": 25
+      },
+      "lookup": {
+        "attempted": 10,
+        "completed": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "malformed": 0,
+        "providerErrors": 10
+      }
+    },
+    "pairs": {
+      "layout": {
+        "attempted": 10,
+        "completed": 0,
+        "bothCorrect": 0,
+        "comparable": 0,
+        "repeated": 0,
+        "changed": 0,
+        "repeatedWrong": 0,
+        "changedWrong": 0
+      },
+      "data": {
+        "attempted": 10,
+        "completed": 0,
+        "bothCorrect": 0,
+        "comparable": 0,
+        "repeated": 0,
+        "changed": 0,
+        "repeatedWrong": 0,
+        "changedWrong": 0
+      }
+    }
+  }
+}

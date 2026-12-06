@@ -1,0 +1,12 @@
+[
+  { "id": "title", "text": "This is the Picasso Visual Task Factory. It tests whether an AI model can really read a business dashboard, and it proves every answer it scores." },
+  { "id": "problem", "text": "Teams now ask vision models questions about charts. But when a model tells you which regions hit their target, how do you know it's right? You need ground truth, not a guess." },
+  { "id": "generate", "text": "The factory starts from a seed. It generates regional revenue data, then renders it as a dashboard with fixed axes, visible values, and the target printed on both charts. The same seed always produces the same pixels." },
+  { "id": "ask", "text": "The model receives only the image and one question: which regions met or exceeded the revenue target in both quarters? It never sees the underlying data." },
+  { "id": "verify", "text": "Meanwhile, a separate verifier computes the answer straight from the data. North and South clear one hundred thousand dollars in both quarters. East and West each miss one quarter. The model answered North, South. Correct, with the evidence attached." },
+  { "id": "layout", "text": "Then come the matched pairs. First, a layout swap. The two quarter charts trade places, but nothing in the data changes, so the right answer must stay exactly the same." },
+  { "id": "data", "text": "Second, a data change. North's second-quarter revenue drops from one hundred and two to ninety-nine, just below target. Now the only correct answer is South. A model that truly reads the chart has to notice." },
+  { "id": "scoring", "text": "Every reply is scored strictly. Wrong, malformed, and unavailable replies are counted separately, and a pair only passes if both answers match their own verified result. Any saved run can be replayed and re-scored without calling the model again." },
+  { "id": "results", "text": "In our first live runs with Gemini, all eight scored replies were correct. A free-tier quota stopped the rest, and the factory recorded those calls as unavailable, not as mistakes." },
+  { "id": "close", "text": "Picasso Visual Task Factory. Every score comes with its proof." }
+]
