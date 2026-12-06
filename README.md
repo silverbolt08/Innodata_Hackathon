@@ -2,6 +2,12 @@
 
 The factory turns a numeric seed into a controlled visual reasoning experiment. Each seed produces canonical revenue rows for four regions across two quarters. Picasso renders those rows as a deterministic two-card dashboard PNG. A vision model receives only that PNG and a question. A separate verifier computes the correct answer from the rows and records row-level evidence, so every model reply is scored against the data rather than against another model. Each seed also yields two matched variants. The layout variant swaps the quarter cards and must keep the same answer. The data variant moves one cell across the target and must change the answer. Every run is saved as a replayable bundle.
 
+## Demo video
+
+[`video/picasso-visual-task-factory-demo.mp4`](video/picasso-visual-task-factory-demo.mp4): 2 min 50 s, 1080p, with AI narration. It walks through generating, asking, verifying, the two matched pairs, scoring and the first live results. The slides are rendered from real factory output (seed 1 dashboards, verifier evidence, the saved runs). Narration is Gemini TTS (`video/narration.json`, `video/tts.mjs`).
+
+Rebuild it: `node --experimental-strip-types video/scenes.mjs`, then `FFMPEG=<path to ffmpeg> node video/build.mjs`.
+
 ## Reference experiment (seed 1)
 
 Target: $100k per region per quarter. Question: "Which regions met or exceeded the revenue target in both quarters? List all that qualify, or answer none."
